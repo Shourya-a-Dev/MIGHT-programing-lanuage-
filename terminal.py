@@ -62,22 +62,6 @@ class editor :
         AskForSave = input("save the project <y/n>")
         if AskForSave == "y" : 
             pass
-        # need e2ee later
-
-def convert( s: str, numRows: int) -> str:
-        re = [[] for i in range(numRows)]
-        pos = 0
-        depos = False
-        for i in s :
-            # pos chanegs
-            if depos : pos -= 1
-            else : pos += 1
-            if pos == numRows -1 or pos == 0:
-                depos = not depos
-            # adder
-            print(pos,len(re))
-        return re
-convert("a",1)
 
 
 # Red Text: \033[31mGreen Text: \033[32mYellow Text: \033[33mBlue Text: \033[34mPurple Text: \033[35mCyan Text: \033[36m
